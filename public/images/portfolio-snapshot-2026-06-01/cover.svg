@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">2026.6.1 Portfolio Snapshot cover illustration</title>
+  <desc id="desc">A warm editorial-style portfolio snapshot with a muted allocation chart, three main buckets for AI, BTC, and cash, and small satellite holdings.</desc>
+  <rect width="1200" height="675" fill="#F4F1EA"/>
+  <rect x="72" y="68" width="1056" height="540" rx="26" fill="#EEE7DC" stroke="#C6B9A8" stroke-width="3"/>
+
+  <g opacity="0.75" stroke="#D4C8B7" stroke-width="2">
+    <path d="M120 170H1080"/>
+    <path d="M120 260H1080"/>
+    <path d="M120 350H1080"/>
+    <path d="M120 440H1080"/>
+    <path d="M120 530H1080"/>
+  </g>
+
+  <g transform="translate(156 142)">
+    <text x="0" y="0" fill="#5F574C" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="48" font-weight="700">Portfolio Snapshot</text>
+    <text x="2" y="44" fill="#8D7D68" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24">2026.06.01 · 21 holdings</text>
+  </g>
+
+  <g transform="translate(252 230)">
+    <circle cx="300" cy="176" r="150" fill="#D8CEC0"/>
+    <path d="M300 176L300 26A150 150 0 0 1 439 233Z" fill="#7C9A8D" stroke="#EEE7DC" stroke-width="5"/>
+    <path d="M300 176L439 233A150 150 0 0 1 228 312Z" fill="#B99A62" stroke="#EEE7DC" stroke-width="5"/>
+    <path d="M300 176L228 312A150 150 0 0 1 300 26Z" fill="#AEB6A1" stroke="#EEE7DC" stroke-width="5"/>
+    <circle cx="300" cy="176" r="72" fill="#F4F1EA" stroke="#5F574C" stroke-width="4"/>
+    <text x="300" y="168" text-anchor="middle" fill="#5F574C" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="700">AI</text>
+    <text x="300" y="202" text-anchor="middle" fill="#8D7D68" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24">BTC</text>
+  </g>
+
+  <g fill="#F9F6F0" stroke="#5F574C" stroke-width="3">
+    <rect x="764" y="238" width="210" height="76" rx="16"/>
+    <rect x="764" y="338" width="210" height="76" rx="16"/>
+    <rect x="764" y="438" width="210" height="76" rx="16"/>
+  </g>
+
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="802" y="286" fill="#5F574C" font-size="30" font-weight="700">AI</text>
+    <text x="918" y="286" fill="#8D7D68" font-size="24" text-anchor="end">NVDA · TSM</text>
+    <text x="802" y="386" fill="#5F574C" font-size="30" font-weight="700">BTC</text>
+    <text x="918" y="386" fill="#8D7D68" font-size="24" text-anchor="end">Spot · IBIT</text>
+    <text x="802" y="486" fill="#5F574C" font-size="30" font-weight="700">Cash</text>
+    <text x="918" y="486" fill="#8D7D68" font-size="24" text-anchor="end">SPAXX</text>
+  </g>
+
+  <g fill="none" stroke="#8D7D68" stroke-width="5" stroke-linecap="round" opacity="0.85">
+    <path d="M220 540c52-30 112-30 164 0"/>
+    <path d="M432 540c52-30 112-30 164 0"/>
+    <path d="M644 540c52-30 112-30 164 0"/>
+  </g>
+
+  <g fill="#C6B9A8">
+    <circle cx="214" cy="544" r="8"/>
+    <circle cx="390" cy="544" r="8"/>
+    <circle cx="426" cy="544" r="8"/>
+    <circle cx="602" cy="544" r="8"/>
+    <circle cx="638" cy="544" r="8"/>
+    <circle cx="814" cy="544" r="8"/>
+  </g>
+</svg>
