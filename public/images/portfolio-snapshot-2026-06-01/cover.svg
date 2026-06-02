@@ -1,62 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-  <title id="title">2026.6.1 Portfolio Snapshot</title>
-  <desc id="desc">A minimal portfolio snapshot with three large anchors and smaller satellite positions.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b1120"/>
-      <stop offset="55%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#020617"/>
-    </linearGradient>
-    <linearGradient id="ai" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#60a5fa"/>
-      <stop offset="100%" stop-color="#22d3ee"/>
-    </linearGradient>
-    <linearGradient id="btc" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#fbbf24"/>
-      <stop offset="100%" stop-color="#f97316"/>
-    </linearGradient>
-    <linearGradient id="cash" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#34d399"/>
-      <stop offset="100%" stop-color="#10b981"/>
-    </linearGradient>
-    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="18" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">2026.6.1 Portfolio Snapshot cover illustration</title>
+  <desc id="desc">A warm editorial-style portfolio snapshot with a muted allocation chart, three main buckets for AI, BTC, and cash, and small satellite holdings.</desc>
+  <rect width="1200" height="675" fill="#F4F1EA"/>
+  <rect x="72" y="68" width="1056" height="540" rx="26" fill="#EEE7DC" stroke="#C6B9A8" stroke-width="3"/>
 
-  <rect width="1200" height="630" fill="url(#bg)"/>
-  <g opacity="0.16" stroke="#94a3b8" stroke-width="1">
-    <path d="M120 120H1080M120 210H1080M120 300H1080M120 390H1080M120 480H1080"/>
-    <path d="M180 80V540M300 80V540M420 80V540M540 80V540M660 80V540M780 80V540M900 80V540M1020 80V540"/>
+  <g opacity="0.75" stroke="#D4C8B7" stroke-width="2">
+    <path d="M120 170H1080"/>
+    <path d="M120 260H1080"/>
+    <path d="M120 350H1080"/>
+    <path d="M120 440H1080"/>
+    <path d="M120 530H1080"/>
   </g>
 
-  <text x="96" y="118" fill="#e5e7eb" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="58" font-weight="700">2026.6.1</text>
-  <text x="96" y="166" fill="#94a3b8" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" letter-spacing="4">PORTFOLIO SNAPSHOT</text>
-
-  <g filter="url(#softGlow)">
-    <circle cx="374" cy="345" r="112" fill="url(#ai)" opacity="0.92"/>
-    <circle cx="610" cy="345" r="92" fill="url(#btc)" opacity="0.92"/>
-    <circle cx="808" cy="345" r="82" fill="url(#cash)" opacity="0.92"/>
+  <g transform="translate(156 142)">
+    <text x="0" y="0" fill="#5F574C" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="48" font-weight="700">Portfolio Snapshot</text>
+    <text x="2" y="44" fill="#8D7D68" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24">2026.06.01 · 21 holdings</text>
   </g>
 
-  <g fill="#0f172a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="800" text-anchor="middle">
-    <text x="374" y="356" font-size="46">AI</text>
-    <text x="610" y="356" font-size="42">BTC</text>
-    <text x="808" y="356" font-size="34">CASH</text>
+  <g transform="translate(252 230)">
+    <circle cx="300" cy="176" r="150" fill="#D8CEC0"/>
+    <path d="M300 176L300 26A150 150 0 0 1 439 233Z" fill="#7C9A8D" stroke="#EEE7DC" stroke-width="5"/>
+    <path d="M300 176L439 233A150 150 0 0 1 228 312Z" fill="#B99A62" stroke="#EEE7DC" stroke-width="5"/>
+    <path d="M300 176L228 312A150 150 0 0 1 300 26Z" fill="#AEB6A1" stroke="#EEE7DC" stroke-width="5"/>
+    <circle cx="300" cy="176" r="72" fill="#F4F1EA" stroke="#5F574C" stroke-width="4"/>
+    <text x="300" y="168" text-anchor="middle" fill="#5F574C" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="700">AI</text>
+    <text x="300" y="202" text-anchor="middle" fill="#8D7D68" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24">BTC</text>
   </g>
 
-  <g fill="none" stroke="#cbd5e1" stroke-width="2" opacity="0.42">
-    <circle cx="492" cy="247" r="18"/>
-    <circle cx="523" cy="475" r="13"/>
-    <circle cx="723" cy="231" r="15"/>
-    <circle cx="913" cy="422" r="19"/>
-    <circle cx="945" cy="302" r="11"/>
-    <path d="M488 249l-64 54M523 475l55-92M723 231l-55 67M913 422l-72-31M945 302l-94 28"/>
+  <g fill="#F9F6F0" stroke="#5F574C" stroke-width="3">
+    <rect x="764" y="238" width="210" height="76" rx="16"/>
+    <rect x="764" y="338" width="210" height="76" rx="16"/>
+    <rect x="764" y="438" width="210" height="76" rx="16"/>
   </g>
 
-  <text x="96" y="548" fill="#cbd5e1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28">21 positions. 3 real bets.</text>
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="802" y="286" fill="#5F574C" font-size="30" font-weight="700">AI</text>
+    <text x="918" y="286" fill="#8D7D68" font-size="24" text-anchor="end">NVDA · TSM</text>
+    <text x="802" y="386" fill="#5F574C" font-size="30" font-weight="700">BTC</text>
+    <text x="918" y="386" fill="#8D7D68" font-size="24" text-anchor="end">Spot · IBIT</text>
+    <text x="802" y="486" fill="#5F574C" font-size="30" font-weight="700">Cash</text>
+    <text x="918" y="486" fill="#8D7D68" font-size="24" text-anchor="end">SPAXX</text>
+  </g>
+
+  <g fill="none" stroke="#8D7D68" stroke-width="5" stroke-linecap="round" opacity="0.85">
+    <path d="M220 540c52-30 112-30 164 0"/>
+    <path d="M432 540c52-30 112-30 164 0"/>
+    <path d="M644 540c52-30 112-30 164 0"/>
+  </g>
+
+  <g fill="#C6B9A8">
+    <circle cx="214" cy="544" r="8"/>
+    <circle cx="390" cy="544" r="8"/>
+    <circle cx="426" cy="544" r="8"/>
+    <circle cx="602" cy="544" r="8"/>
+    <circle cx="638" cy="544" r="8"/>
+    <circle cx="814" cy="544" r="8"/>
+  </g>
 </svg>
