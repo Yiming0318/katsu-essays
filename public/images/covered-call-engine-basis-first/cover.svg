@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Basis-first covered call scanner</title>
+  <desc id="desc">A shield protecting cost basis beside option cards and a one-hundred-point scoring panel.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#172554"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#background)"/>
+
+  <g opacity="0.12" stroke="#cbd5e1" stroke-width="2">
+    <path d="M0 500H1200"/>
+    <path d="M0 420H1200"/>
+    <path d="M0 340H1200"/>
+    <path d="M0 260H1200"/>
+    <path d="M0 180H1200"/>
+    <path d="M170 0V630"/>
+    <path d="M360 0V630"/>
+    <path d="M550 0V630"/>
+    <path d="M740 0V630"/>
+    <path d="M930 0V630"/>
+  </g>
+
+  <text x="84" y="92" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="800">BASIS FIRST</text>
+  <text x="86" y="132" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="24">Covered Call Engine</text>
+
+  <g transform="translate(95 190)" filter="url(#shadow)">
+    <path d="M175 0L315 48V174C315 274 250 344 175 382C100 344 35 274 35 174V48L175 0Z" fill="#0f172a" stroke="url(#shield)" stroke-width="10"/>
+    <path d="M105 190L153 238L250 130" fill="none" stroke="url(#shield)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="175" y="318" text-anchor="middle" fill="#e2e8f0" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700">COST BASIS</text>
+  </g>
+
+  <g transform="translate(475 180)" filter="url(#shadow)">
+    <rect width="630" height="355" rx="32" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+    <text x="45" y="62" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">CONTRACT SCORE</text>
+    <text x="535" y="68" fill="#67e8f9" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="800">100</text>
+
+    <g font-family="Inter, Arial, sans-serif" font-size="20" fill="#cbd5e1">
+      <text x="45" y="125">Delta</text>
+      <text x="45" y="169">Upside</text>
+      <text x="45" y="213">Basis safety</text>
+      <text x="45" y="257">Liquidity</text>
+      <text x="45" y="301">DTE + Yield</text>
+    </g>
+
+    <g transform="translate(205 105)">
+      <rect width="340" height="18" rx="9" fill="#1e293b"/>
+      <rect width="270" height="18" rx="9" fill="#38bdf8"/>
+      <rect y="44" width="340" height="18" rx="9" fill="#1e293b"/>
+      <rect y="44" width="238" height="18" rx="9" fill="#818cf8"/>
+      <rect y="88" width="340" height="18" rx="9" fill="#1e293b"/>
+      <rect y="88" width="310" height="18" rx="9" fill="#22c55e"/>
+      <rect y="132" width="340" height="18" rx="9" fill="#1e293b"/>
+      <rect y="132" width="205" height="18" rx="9" fill="#f59e0b"/>
+      <rect y="176" width="340" height="18" rx="9" fill="#1e293b"/>
+      <rect y="176" width="224" height="18" rx="9" fill="#a78bfa"/>
+    </g>
+
+    <g transform="translate(44 319)" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">
+      <rect width="112" height="38" rx="19" fill="#14532d"/>
+      <text x="56" y="26" text-anchor="middle" fill="#bbf7d0">SELL</text>
+      <rect x="130" width="112" height="38" rx="19" fill="#713f12"/>
+      <text x="186" y="26" text-anchor="middle" fill="#fde68a">WAIT</text>
+      <rect x="260" width="112" height="38" rx="19" fill="#7f1d1d"/>
+      <text x="316" y="26" text-anchor="middle" fill="#fecaca">AVOID</text>
+    </g>
+  </g>
+
+  <text x="600" y="592" text-anchor="middle" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="22">Hard risk filters first. Premium second.</text>
+</svg>

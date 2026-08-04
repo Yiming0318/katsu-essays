@@ -1,0 +1,129 @@
+---
+title: "I Open-Sourced a Basis-First Covered Call Scanner"
+subtitle: "A small tool that screens option chains without pretending premium is free money."
+category: "Markets & Investing"
+pubDate: 2026-08-03
+slug: "covered-call-engine-basis-first"
+readingTime: "4 min read"
+description: "Why I built a covered-call scanner that protects cost basis first, applies hard risk filters, and only then scores the remaining contracts."
+featured: false
+coverImage: "/images/covered-call-engine-basis-first/cover.svg"
+coverAlt: "A covered-call screening dashboard with a shield, option contracts, and a 100-point scoring gauge."
+---
+
+# I Open-Sourced a Basis-First Covered Call Scanner
+
+I recently turned my covered-call screening rules into a small open-source project:
+
+**[Covered Call Engine](https://github.com/Yiming0318/covered-call-engine)**
+
+It reads a user's local holdings, cost basis, and existing short calls, scans option chains, and ranks possible covered-call candidates.
+
+It does **not** connect to a brokerage account or place trades.
+
+> **Risk disclaimer:** This is an educational research tool, not financial advice or a profit guarantee. Market data, user inputs, and software outputs can all be wrong. Covered calls can still produce large losses, cap upside, trigger early assignment, and create tax consequences. Every result should be independently verified before trading.
+
+## The Strategy: Basis First
+
+The tool is intentionally not designed to find the highest premium.
+
+Its first question is:
+
+> If the shares are called away, will the strike price plus a conservative portion of the premium still be above the adjusted cost basis?
+
+If assignment would lock in a loss, the contract is blocked by default.
+
+Only after passing that check does the engine consider:
+
+- how far the strike is above the current stock price,
+- Delta and assignment risk,
+- days to expiration,
+- annualized premium yield,
+- liquidity and bid-ask spread,
+- recent price momentum,
+- and how much of the position is already covered.
+
+The goal is simple: avoid selling away a long-term position too cheaply just because the premium looks attractive.
+
+## Hard Filters Before Scoring
+
+A contract can be rejected immediately when:
+
+- assignment would fall below cost basis,
+- the strike leaves too little upside,
+- Delta is missing or above the configured limit,
+- the bid-ask spread is too wide,
+- the stock has risen too quickly over the previous 20 days,
+- or there are no uncovered shares left.
+
+This matters because a high score should never override a basic risk rule.
+
+The engine therefore works in two stages:
+
+1. **Pass the hard risk filters.**
+2. **Score the contracts that remain.**
+
+## The 100-Point Score
+
+Eligible contracts are scored using six components:
+
+| Component | Weight |
+|---|---:|
+| Delta | 25 points |
+| Upside to strike | 20 points |
+| Cost-basis safety | 20 points |
+| Liquidity | 15 points |
+| Days to expiration | 10 points |
+| Annualized premium yield | 10 points |
+
+The final labels are:
+
+- **SELL:** 70 or above
+- **WAIT:** 55 to 69.9
+- **AVOID:** below 55, or any hard rule is violated
+
+`WAIT` means the contract is broadly acceptable, but the current live price may not be attractive enough.
+
+This weighting is deliberately conservative. Cost-basis safety, low Delta, and preserving upside matter more than maximizing premium.
+
+## Different Rules for Different Positions
+
+Not every holding should use the same covered-call settings.
+
+The engine supports separate profiles for:
+
+- **Core positions:** lower Delta, farther strikes, longer expirations, and limited coverage
+- **Long-term positions:** still conservative, but slightly more flexible
+- **Trading positions:** higher allowed Delta and coverage
+- **Leveraged ETFs:** lower coverage and stricter assignment-risk limits
+
+All thresholds are configurable in `config.yaml`.
+
+Users provide their own local files:
+
+- `holdings.csv`
+- `existing_short_calls.csv`
+- `config.yaml`
+
+These private files and generated reports are ignored by Git by default, so personal holdings should not be committed to the public repository.
+
+## Why Open Source It?
+
+The main value is transparency.
+
+A user can see:
+
+- why a contract was selected,
+- why another one was rejected,
+- how available contract capacity was calculated,
+- and exactly which assumptions produced the score.
+
+That does not make the output correct. It only makes the logic inspectable and easier to challenge.
+
+The project is available here:
+
+**[github.com/Yiming0318/covered-call-engine](https://github.com/Yiming0318/covered-call-engine)**
+
+The philosophy behind it is straightforward:
+
+> A tool can help enforce discipline, but it cannot absorb the risk for you.
